@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="449" viewBox="0 0 1040 449" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif" data-source-sha256="e17bf31b63d9a1252c6be9335b7a4b551380fb319c866d4f846ffb89269cb420">
+  <title id="title">6 verification tokens per request</title>
+  <desc id="desc">Median BF16 single-layer KDA verification latency from 1 through 60 requests per batch. Left: Atlas 850E. Right: Atlas 850. Solid teal is fused WholeKDA. Dashed gray is unfused.</desc>
+  <rect x="0" y="0" width="1040" height="449" fill="#ffffff" />
+  <text x="28" y="40" font-size="30" font-weight="700" fill="#172b3d" text-anchor="start">6 verification tokens per request</text>
+  <text x="28" y="69" font-size="18" font-weight="400" fill="#415465" text-anchor="start">Batch 1–60  ·  BF16 single-layer graph replay</text>
+  <g transform="translate(17,0)" data-device="850E" data-tokens="6" data-y-max="1500">
+    <text x="12" y="108" font-size="23" font-weight="700" fill="#172b3d" text-anchor="start">Atlas 850E</text>
+    <line x1="55" y1="132" x2="89" y2="132" stroke="#525c70" stroke-width="3" stroke-dasharray="7 4" data-key="Unfused" />
+    <text x="97" y="137" font-size="17" font-weight="600" fill="#172b3d" text-anchor="start">Unfused</text>
+    <line x1="205" y1="132" x2="239" y2="132" stroke="#007b70" stroke-width="3" data-key="Fused (WholeKDA)" />
+    <text x="247" y="137" font-size="17" font-weight="600" fill="#172b3d" text-anchor="start">Fused (WholeKDA)</text>
+    <text x="60" y="167" font-size="15" font-weight="600" fill="#172b3d" text-anchor="start">Median latency (µs)</text>
+    <line x1="60" y1="385.0" x2="487" y2="385.0" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="390.0" font-size="14" font-weight="400" fill="#415465" text-anchor="end">0</text>
+    <line x1="60" y1="315.6666666666667" x2="487" y2="315.6666666666667" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="320.6666666666667" font-size="14" font-weight="400" fill="#415465" text-anchor="end">500</text>
+    <line x1="60" y1="246.33333333333334" x2="487" y2="246.33333333333334" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="251.33333333333334" font-size="14" font-weight="400" fill="#415465" text-anchor="end">1000</text>
+    <line x1="60" y1="177.0" x2="487" y2="177.0" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="182.0" font-size="14" font-weight="400" fill="#415465" text-anchor="end">1500</text>
+    <line x1="60.0" y1="385" x2="60.0" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="60.0" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">1</text>
+    <line x1="125.13559322033899" y1="385" x2="125.13559322033899" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="125.13559322033899" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">10</text>
+    <line x1="197.5084745762712" y1="385" x2="197.5084745762712" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="197.5084745762712" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">20</text>
+    <line x1="269.8813559322034" y1="385" x2="269.8813559322034" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="269.8813559322034" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">30</text>
+    <line x1="342.2542372881356" y1="385" x2="342.2542372881356" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="342.2542372881356" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">40</text>
+    <line x1="414.6271186440678" y1="385" x2="414.6271186440678" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="414.6271186440678" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">50</text>
+    <line x1="487.0" y1="385" x2="487.0" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="487.0" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">60</text>
+    <text x="273.5" y="434" font-size="16" font-weight="600" fill="#172b3d" text-anchor="middle">Batch size (requests)</text>
+    <polyline points="60.000,363.723 67.237,361.874 74.475,359.888 81.712,358.143 88.949,356.196 96.186,353.165 103.424,351.244 110.661,349.305 117.898,348.154 125.136,346.363 132.373,343.717 139.610,341.630 146.847,339.625 154.085,335.004 161.322,336.461 168.559,334.057 175.797,329.540 183.034,330.612 190.271,326.176 197.508,327.468 204.746,325.250 211.983,319.220 219.220,319.779 226.458,318.033 233.695,313.923 240.932,311.964 248.169,310.105 255.407,308.574 262.644,306.788 269.881,305.331 277.119,302.929 284.356,301.321 291.593,298.169 298.831,296.318 306.068,294.642 313.305,292.528 320.542,290.417 327.780,288.100 335.017,285.894 342.254,284.375 349.492,282.590 356.729,281.198 363.966,273.546 371.203,271.681 378.441,270.069 385.678,268.032 392.915,265.370 400.153,263.921 407.390,262.433 414.627,260.496 421.864,258.501 429.102,256.601 436.339,254.227 443.576,252.677 450.814,250.662 458.051,249.284 465.288,246.781 472.525,244.969 479.763,242.648 487.000,240.582" stroke="#525c70" stroke-width="2.8" stroke-dasharray="7 4" stroke-linejoin="round" fill="none" data-method="Unfused">
+      <title>Atlas 850E · 6 verification tokens per request · Unfused</title>
+    </polyline>
+    <polyline points="60.000,370.168 67.237,369.118 74.475,368.162 81.712,367.381 88.949,366.723 96.186,365.780 103.424,364.931 110.661,364.144 117.898,363.650 125.136,362.984 132.373,362.016 139.610,361.434 146.847,360.998 154.085,359.766 161.322,359.253 168.559,358.679 175.797,357.593 183.034,357.254 190.271,355.501 197.508,354.665 204.746,354.144 211.983,352.731 219.220,352.126 226.458,351.719 233.695,350.235 240.932,350.095 248.169,347.384 255.407,346.799 262.644,346.188 269.881,345.015 277.119,344.019 284.356,342.805 291.593,341.377 298.831,340.701 306.068,339.361 313.305,338.349 320.542,337.177 327.780,335.706 335.017,334.686 342.254,334.512 349.492,332.994 356.729,333.212 363.966,330.914 371.203,330.507 378.441,329.631 385.678,328.040 392.915,327.368 400.153,326.872 407.390,324.405 414.627,323.822 421.864,290.310 429.102,289.889 436.339,288.901 443.576,276.876 450.814,276.016 458.051,275.411 465.288,274.908 472.525,273.898 479.763,273.231 487.000,272.333" stroke="#007b70" stroke-width="2.8" stroke-linejoin="round" fill="none" data-method="Fused (WholeKDA)">
+      <title>Atlas 850E · 6 verification tokens per request · Fused (WholeKDA)</title>
+    </polyline>
+  </g>
+  <g transform="translate(528,0)" data-device="850" data-tokens="6" data-y-max="1500">
+    <text x="12" y="108" font-size="23" font-weight="700" fill="#172b3d" text-anchor="start">Atlas 850</text>
+    <line x1="55" y1="132" x2="89" y2="132" stroke="#525c70" stroke-width="3" stroke-dasharray="7 4" data-key="Unfused" />
+    <text x="97" y="137" font-size="17" font-weight="600" fill="#172b3d" text-anchor="start">Unfused</text>
+    <line x1="205" y1="132" x2="239" y2="132" stroke="#007b70" stroke-width="3" data-key="Fused (WholeKDA)" />
+    <text x="247" y="137" font-size="17" font-weight="600" fill="#172b3d" text-anchor="start">Fused (WholeKDA)</text>
+    <text x="60" y="167" font-size="15" font-weight="600" fill="#172b3d" text-anchor="start">Median latency (µs)</text>
+    <line x1="60" y1="385.0" x2="487" y2="385.0" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="390.0" font-size="14" font-weight="400" fill="#415465" text-anchor="end">0</text>
+    <line x1="60" y1="315.6666666666667" x2="487" y2="315.6666666666667" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="320.6666666666667" font-size="14" font-weight="400" fill="#415465" text-anchor="end">500</text>
+    <line x1="60" y1="246.33333333333334" x2="487" y2="246.33333333333334" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="251.33333333333334" font-size="14" font-weight="400" fill="#415465" text-anchor="end">1000</text>
+    <line x1="60" y1="177.0" x2="487" y2="177.0" stroke="#d5dfe6" stroke-width="1" />
+    <text x="53" y="182.0" font-size="14" font-weight="400" fill="#415465" text-anchor="end">1500</text>
+    <line x1="60.0" y1="385" x2="60.0" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="60.0" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">1</text>
+    <line x1="125.13559322033899" y1="385" x2="125.13559322033899" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="125.13559322033899" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">10</text>
+    <line x1="197.5084745762712" y1="385" x2="197.5084745762712" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="197.5084745762712" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">20</text>
+    <line x1="269.8813559322034" y1="385" x2="269.8813559322034" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="269.8813559322034" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">30</text>
+    <line x1="342.2542372881356" y1="385" x2="342.2542372881356" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="342.2542372881356" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">40</text>
+    <line x1="414.6271186440678" y1="385" x2="414.6271186440678" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="414.6271186440678" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">50</text>
+    <line x1="487.0" y1="385" x2="487.0" y2="390" stroke="#415465" stroke-width="1" />
+    <text x="487.0" y="408" font-size="15" font-weight="400" fill="#415465" text-anchor="middle">60</text>
+    <text x="273.5" y="434" font-size="16" font-weight="600" fill="#172b3d" text-anchor="middle">Batch size (requests)</text>
+    <polyline points="60.000,353.225 67.237,350.858 74.475,349.019 81.712,346.754 88.949,344.585 96.186,341.103 103.424,338.755 110.661,336.400 117.898,335.397 125.136,333.233 132.373,330.339 139.610,328.304 146.847,326.258 154.085,319.374 161.322,317.795 168.559,316.035 175.797,314.145 183.034,312.420 190.271,310.659 197.508,309.126 204.746,307.613 211.983,304.802 219.220,302.751 226.458,301.160 233.695,303.979 240.932,302.231 248.169,295.809 255.407,293.943 262.644,292.158 269.881,291.057 277.119,289.427 284.356,287.798 291.593,288.069 298.831,286.554 306.068,284.607 313.305,283.001 320.542,281.409 327.780,279.510 335.017,277.424 342.254,275.659 349.492,269.484 356.729,267.667 363.966,265.271 371.203,263.353 378.441,261.361 385.678,259.947 392.915,258.077 400.153,256.467 407.390,257.545 414.627,255.658 421.864,248.927 429.102,247.456 436.339,245.883 443.576,242.640 450.814,240.903 458.051,238.815 465.288,236.226 472.525,235.094 479.763,233.470 487.000,231.090" stroke="#525c70" stroke-width="2.8" stroke-dasharray="7 4" stroke-linejoin="round" fill="none" data-method="Unfused">
+      <title>Atlas 850 · 6 verification tokens per request · Unfused</title>
+    </polyline>
+    <polyline points="60.000,357.950 67.237,356.627 74.475,355.643 81.712,354.788 88.949,354.137 96.186,353.072 103.424,352.264 110.661,351.495 117.898,350.407 125.136,349.742 132.373,348.217 139.610,347.689 146.847,346.664 154.085,345.723 161.322,345.010 168.559,344.269 175.797,342.723 183.034,342.215 190.271,340.849 197.508,340.115 204.746,339.324 211.983,337.855 219.220,336.936 226.458,336.112 233.695,335.215 240.932,334.208 248.169,332.813 255.407,332.079 262.644,331.015 269.881,330.186 277.119,329.468 284.356,328.648 291.593,326.978 298.831,326.208 306.068,325.184 313.305,324.461 320.542,323.528 327.780,322.326 335.017,321.408 342.254,320.671 349.492,319.486 356.729,318.584 363.966,316.635 371.203,316.162 378.441,315.128 385.678,313.807 392.915,312.779 400.153,311.890 407.390,310.401 414.627,309.380 421.864,221.911 429.102,220.527 436.339,220.032 443.576,195.415 450.814,194.511 458.051,194.021 465.288,192.974 472.525,192.359 479.763,191.734 487.000,190.577" stroke="#007b70" stroke-width="2.8" stroke-linejoin="round" fill="none" data-method="Fused (WholeKDA)">
+      <title>Atlas 850 · 6 verification tokens per request · Fused (WholeKDA)</title>
+    </polyline>
+  </g>
+</svg>
